@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Park Cities Dental Care in Dallas. Schedule an appointment online or call 214-351-2311. Located at 5600 W. Lovers Lane #216.">
+  <title>Contact Us | Park Cities Dental Care</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar scrolled" role="navigation" aria-label="Main navigation">
+    <div class="container"><a href="index.html" class="nav-logo" aria-label="Park Cities Dental Care Home"><div class="nav-logo-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C8 2 6 5 6 8c0 4 6 14 6 14s6-10 6-14c0-3-2-6-6-6zm0 8a2 2 0 110-4 2 2 0 010 4z"/></svg></div><div class="nav-logo-text">Park Cities<span>Dental Care</span></div></a><div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="reviews.html">Reviews</a><a href="emergency.html">Emergency</a><a href="contact.html" class="active">Contact</a></div><div class="nav-cta"><a href="contact.html" class="btn">Book Now</a></div><button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button></div>
+  </nav>
+  <div class="nav-mobile" role="dialog" aria-label="Mobile navigation"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="gallery.html">Gallery</a><a href="reviews.html">Reviews</a><a href="emergency.html">Emergency</a><a href="contact.html">Contact</a><a href="contact.html" class="btn btn-accent">Book Appointment</a></div>
+
+  <section class="page-hero"><div class="container"><div class="breadcrumb"><a href="index.html">Home</a><span class="separator">/</span><span class="current">Contact</span></div><h1>Contact Us</h1><p>We'd love to hear from you. Reach out to schedule an appointment or ask any questions.</p></div></section>
+
+  <section class="contact-section section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info animate-on-scroll">
+          <h2>Get in Touch</h2>
+          <p>Whether you're ready to schedule an appointment or just have questions about our services, our friendly team is here to help.</p>
+          <div class="contact-methods">
+            <div class="contact-method"><div class="contact-method-icon"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg></div><div class="contact-method-text"><h4>Phone</h4><a href="tel:2143512311">214-351-2311</a></div></div>
+            <div class="contact-method"><div class="contact-method-icon"><svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div class="contact-method-text"><h4>Email</h4><a href="mailto:info@parkcitiesdental.com">info@parkcitiesdental.com</a></div></div>
+            <div class="contact-method"><div class="contact-method-icon"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div class="contact-method-text"><h4>Address</h4><p>5600 W. Lovers Lane #216<br>Dallas, TX 75209</p></div></div>
+            <div class="contact-method"><div class="contact-method-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div class="contact-method-text"><h4>Office Hours</h4><p>Mon–Thu: 8AM–5PM<br>Fri: 8AM–2PM</p></div></div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper animate-on-scroll delay-2">
+          <h3>Schedule an Appointment</h3>
+          <p>Fill out the form below and we'll get back to you within 24 hours.</p>
+          <form id="contactForm" novalidate>
+            <div class="form-grid">
+              <div class="form-group"><label for="firstName">First Name *</label><input type="text" id="firstName" name="firstName" required placeholder="John"></div>
+              <div class="form-group"><label for="lastName">Last Name *</label><input type="text" id="lastName" name="lastName" required placeholder="Doe"></div>
+              <div class="form-group"><label for="email">Email Address *</label><input type="email" id="email" name="email" required placeholder="john@example.com"></div>
+              <div class="form-group"><label for="phone">Phone Number</label><input type="tel" id="phone" name="phone" placeholder="(214) 555-0123"></div>
+              <div class="form-group full-width"><label for="service">Service of Interest</label><select id="service" name="service"><option value="" disabled selected>Select a service</option><option value="implants">Dental Implants</option><option value="cosmetic">Cosmetic Dentistry</option><option value="veneers">Porcelain Veneers</option><option value="whitening">Teeth Whitening</option><option value="invisalign">Invisalign</option><option value="crowns">Crowns & Bridges</option><option value="emergency">Emergency Care</option><option value="other">Other / General</option></select></div>
+              <div class="form-group full-width"><label for="message">Your Message</label><textarea id="message" name="message" placeholder="Tell us about your dental needs or questions..."></textarea></div>
+            </div>
+            <div class="form-submit"><button type="submit" class="btn btn-primary btn-lg">Request Appointment</button></div>
+          </form>
+          <div class="form-success"><svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg><h3>Thank You!</h3><p>Your request has been submitted. We'll contact you within 24 hours to confirm your appointment.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="location-section section-sm bg-light">
+    <div class="container"><div class="location-map" style="height:400px"><div class="map-placeholder"><svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg><span>Interactive Map</span><small>5600 W. Lovers Lane #216, Dallas, TX</small></div></div></div>
+  </section>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container"><div class="footer-grid"><div class="footer-brand"><a href="index.html" class="nav-logo" style="margin-bottom:8px"><div class="nav-logo-icon"><svg viewBox="0 0 24 24"><path d="M12 2C8 2 6 5 6 8c0 4 6 14 6 14s6-10 6-14c0-3-2-6-6-6z"/></svg></div><div class="nav-logo-text" style="color:#fff">Park Cities<span>Dental Care</span></div></a><p>Creating beautiful, healthy smiles in Dallas for over 25 years.</p></div><div class="footer-col"><h4>Quick Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li><li><a href="services.html">Services</a></li><li><a href="reviews.html">Reviews</a></li><li><a href="contact.html">Contact</a></li></ul></div><div class="footer-col"><h4>Services</h4><ul><li><a href="services.html">Dental Implants</a></li><li><a href="services.html">Cosmetic Dentistry</a></li><li><a href="services.html">Veneers</a></li><li><a href="services.html">Invisalign</a></li><li><a href="emergency.html">Emergency Care</a></li></ul></div><div class="footer-col"><h4>Contact</h4><ul><li>5600 W. Lovers Lane #216</li><li>Dallas, TX 75209</li><li><a href="tel:2143512311">214-351-2311</a></li></ul></div></div><div class="footer-bottom"><span>&copy; 2025 Park Cities Dental Care. All rights reserved.</span><div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms</a></div></div></div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
